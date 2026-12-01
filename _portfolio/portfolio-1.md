@@ -6,7 +6,7 @@ collection: portfolio
 
 **IoT / Embedded Systems / Smart Monitoring** — *Raspberry Pi 5, ESP32, Python, Flask, Flask-SocketIO, Arduino, DHT Sensor, pH Sensor, TDS Sensor, Turbidity Sensor, Wi-Fi Communication*
 
-![Smart water tank final steps](/merzhuha.github.io/images/watertank.png)
+![Smart water tank final steps](/merzhuha.github.io/images/watertank.jpg)
 
 ### Overview
 An IoT-based water tank monitoring system designed to collect and visualize water quality and tank condition data using multiple sensors and a Raspberry Pi. The goal is to develop an affordable smart monitoring solution capable of collecting and displaying important water tank parameters in real time.
